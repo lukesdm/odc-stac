@@ -265,6 +265,11 @@ jobs:
         run: |
           echo "/tmp/test_env/bin" >> $GITHUB_PATH
 
+      - name: Patch odc-geo
+        shell: bash
+        run: |
+          pip install "git+https://github.com/opendatacube/odc-geo.git@hs-load"
+
       - name: Install in Edit mode
         shell: bash
         run: |
@@ -322,6 +327,11 @@ jobs:
         shell: bash
         run: |
           echo "/tmp/test_env/bin" >> $GITHUB_PATH
+
+      - name: Patch odc-geo
+        shell: bash
+        run: |
+          pip install "git+https://github.com/opendatacube/odc-geo.git@hs-load"
 
       - name: Install wheels for testing
         shell: bash
