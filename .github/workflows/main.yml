@@ -66,8 +66,8 @@ jobs:
       - uses: conda-incubator/setup-miniconda@v3
         if: steps.conda_cache.outputs.cache-hit != 'true'
         with:
-          miniforge-variant: Mambaforge
-          miniforge-version: latest
+          miniforge-variant: Miniforge3
+          miniforge-version: latest 
           use-mamba: true
 
       - name: Dump Conda Environment Info
@@ -108,8 +108,8 @@ jobs:
       - uses: conda-incubator/setup-miniconda@v3
         if: steps.binder_cache.outputs.cache-hit != 'true'
         with:
-          miniforge-variant: Mambaforge
-          miniforge-version: latest
+          miniforge-variant: Miniforge3
+          miniforge-version: latest 
           use-mamba: true
 
       - name: Dump Conda Environment Info
